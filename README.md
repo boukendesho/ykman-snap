@@ -6,21 +6,6 @@
 
 Configure your YubiKey via the command line.
 
-### Known issues: Pcscd: Communication protocol mismatch!
-
-> Ykman warnnings:
-> WARNING: PC/SC not available. Smart card (CCID) protocols will not function.
-> ERROR: Unable to list devices for connection
-
-Ubuntu 24.10  above or pcscd > 2.3.0 version will  likely encounter this problem.
-Details: https://github.com/Yubico/yubioath-flutter/issues/1725
-
-Please try the edge channel build.
-
-```bash
-$ sudo snap refresh ykman --edge
-```
-
 ### Authors
 
 This snap is maintained by me, and is not necessarily endorsed or officially maintained by the upstream developers. If you encounter any issues, please kindly report it here.
